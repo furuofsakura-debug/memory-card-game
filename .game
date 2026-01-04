@@ -1,0 +1,8 @@
+.game {
+    display: grid;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+    width: fit-content; /* ⭐ DÒNG QUAN TRỌNG */
+}
+
